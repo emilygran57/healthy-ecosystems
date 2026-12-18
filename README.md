@@ -5,6 +5,8 @@ Healthy Ecosystems helps people see how everyday food choices affect the
 and a store to get its **HE Score**, build a shopping list, plan a weekly
 budget, see how much of your spending stays local, and compare choices.
 
+**Live site:** https://healthyecosystems.netlify.app
+
 > Product numbers in this demo are sample data. See
 > [docs/he-score.md](docs/he-score.md) for how the score works and what still
 > needs real data.
