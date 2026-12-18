@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Healthy Ecosystems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Mulish:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=17">
+</head>
+
+<body data-page="home">
+<div class="page">
+
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <img src="assets/logo.svg" alt="">
+    <span>Healthy<br>Ecosystems</span>
+  </a>
+
+  <nav class="main-nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="demo.html">Demo</a>
+    <a href="features.html">Features</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="profile.html">Sign In</a>
+    <a class="pill-button" href="demo.html">Get Started</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Healthy<br>ecosystems is<br>more than a mobile<br>app. <span class="slogans" aria-live="polite">
+      <span class="mission active">It’s a mission.<img src="assets/mission-underline.svg" alt=""></span>
+      <span class="mission">It’s a movement.<img src="assets/slogan-underline-2.svg" alt="" style="width:298px"></span>
+      <span class="mission">It’s a future lifestyle.<img src="assets/slogan-underline-3.svg" alt="" style="width:378px"></span>
+    </span></h1>
+    <a class="button" href="demo.html">Explore the Demo</a>
+  </div>
+  <img class="hero-image" src="assets/hero-groceries.png" alt="A paper bag overflowing with fresh vegetables and fruit">
+</section>
+
+<section class="impact" id="impact">
+  <h2 class="section-title">Learn about your impact for</h2>
+  <div class="impact-panel">
+    <div class="impact-photo" id="impact-photo" aria-live="polite"></div>
+    <div class="field">
+      <label for="product">Product</label>
+      <select id="product" class="select product"></select>
+    </div>
+    <div class="field">
+      <label for="store">Store</label>
+      <select id="store" class="select store"></select>
+    </div>
+    <button class="button" id="calculate" type="button">Calculate Impact</button>
+  </div>
+
+  <div class="stat-cards">
+    <div class="stat-card">
+      <h3>Emissions<br>(per purchase)</h3>
+      <p class="value small-top" id="emissions-value"></p>
+      <span class="tag" id="emissions-tag"></span>
+    </div>
+    <div class="stat-card">
+      <h3>Local Dollar Amount</h3>
+      <p class="value" id="local-value"></p>
+      <span class="tag" id="local-tag"></span>
+    </div>
+    <div class="stat-card">
+      <h3>Health Score</h3>
+      <div class="gauge" id="health-gauge"></div>
+      <span class="tag" id="health-tag"></span>
+    </div>
+    <div class="stat-card">
+      <h3>Ecosystem Score</h3>
+      <p class="value" id="eco-value"></p>
+      <span class="tag" id="eco-tag"></span>
+    </div>
+  </div>
+  <p class="impact-footer"><a id="details-link" href="product.html">See full product details <img src="assets/arrow-right.svg" alt=""></a> <span>Scores use sample data for this demo.</span></p>
+</section>
+
+<section class="how">
+  <h2 class="section-title">How Healthy Ecosystems Works</h2>
+  <div class="steps-line">
+    <div class="steps">
+      <div class="step">
+        <div class="step-circle"><img class="outer" src="assets/step1-outer.svg" alt=""><img class="inner" src="assets/step1-inner.svg" alt=""><span>01. Understand</span></div>
+        <p>Discover what matters most to communities and the challenges they face.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle"><img class="outer" src="assets/step2-outer.svg" alt=""><img class="inner" src="assets/step2-inner.svg" alt=""><span>02. Explore</span></div>
+        <p>Learn how everyday choices influence the environment, local economies, and community health.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle"><img class="outer" src="assets/step3-outer.svg" alt=""><img class="inner" src="assets/step3-inner.svg" alt=""><span>03. Reveal</span></div>
+        <p>Uncover the connections and trade-offs between individual choices and broader ecosystem impacts.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle"><img class="outer" src="assets/step4-outer.svg" alt=""><img class="inner" src="assets/step4-inner.svg" alt=""><span>04. Take Action</span></div>
+        <p>Turn shared insights into meaningful changes that support healthier, more equitable communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products">
+  <h2 class="section-title">Explore Products</h2>
+  <p>Learn more about your impact by checking out everyday products</p>
+  <div class="product-cards" id="featured"></div>
+  <a class="button-green" href="search.html">Explore more products</a>
+</section>
+
+<section class="cta home-cta">
+  <img src="assets/sprout-icon.svg" alt="">
+  <h2>Every Choice Makes a Difference</h2>
+  <p>Explore the connections behind your everyday choices and discover your impact on a healthier, more sustainable future.</p>
+  <a class="button dark-text" href="demo.html">Explore Demo</a>
+</section>
+
+<footer class="site-footer"></footer>
+</div>
+<script src="data.js?v=17"></script>
+<script src="app.js?v=17"></script>
+</body>
+</html>

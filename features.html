@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features | Healthy Ecosystems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Mulish:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=17">
+</head>
+
+<body data-page="features">
+<div class="page">
+
+
+<header class="site-header bordered">
+  <a class="logo" href="index.html">
+    <img src="assets/logo.svg" alt="">
+    <span>Healthy<br>Ecosystems</span>
+  </a>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="demo.html">Demo</a>
+    <a href="features.html" class="active">Features</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="profile.html">Sign In</a>
+    <a class="pill-button" href="demo.html">Get Started</a>
+  </div>
+</header>
+
+<section class="features-hero">
+  <p class="eyebrow">Features</p>
+  <h1>A tour of the Healthy Ecosystems demo</h1>
+  <p>Every screen in the demo, what it does, and a live preview using your own list. See the trade-offs between the local economy, community health and the environment behind everyday food choices, and how those choices reach your neighbors.</p>
+  <nav class="feature-jump" aria-label="Demo screens">
+    <a href="#dashboard">Dashboard</a>
+    <a href="#search">Search &amp; products</a>
+    <a href="#compare">Compare</a>
+    <a href="#list">List</a>
+    <a href="#budget">Budget</a>
+    <a href="#local">Local Dollar</a>
+    <a href="#profile">Profile</a>
+    <a href="#scan">Scan</a>
+    <a href="#score">HE Score</a>
+  </nav>
+  <a class="button" href="demo.html">Open the demo</a>
+</section>
+
+<section class="tour">
+  <article class="tour-row" id="dashboard">
+    <div class="tour-text">
+      <p class="eyebrow">Dashboard</p>
+      <h3>Your Ecosystems Score at a glance</h3>
+      <p>The demo opens on a dashboard that sums up everything on your list.</p>
+      <ul><li>Ecosystems Score with a progress bar</li><li>Emissions, local dollars and an animated health gauge</li><li>Weekly budget, top items and recent purchases</li></ul>
+      <a class="button" href="demo.html">Open the dashboard</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">demo.html</span>
+      <div class="preview-body" id="pv-dashboard"></div>
+    </div>
+  </article>
+  <article class="tour-row flip" id="search">
+    <div class="tour-text">
+      <p class="eyebrow">Search &amp; products</p>
+      <h3>Find a product and see its impact</h3>
+      <p>Search by name or category, or tap a suggestion. Every product has its own page.</p>
+      <ul><li>Quick-search chips like Milk, Eggs and Apples</li><li>Product pages with impact by store</li><li>Better swaps that score higher</li></ul>
+      <a class="button" href="search.html">Search products</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">search.html</span>
+      <div class="preview-body" id="pv-search"></div>
+    </div>
+  </article>
+  <article class="tour-row" id="compare">
+    <div class="tour-text">
+      <p class="eyebrow">Compare</p>
+      <h3>Put two choices side by side</h3>
+      <p>See the trade-offs between two products at the store you shop at.</p>
+      <ul><li>Ecosystems Score, emissions, health, local dollars and price</li><li>The better value in each row is highlighted</li><li>Add the winner straight to your list</li></ul>
+      <a class="button" href="compare.html">Compare products</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">compare.html</span>
+      <div class="preview-body" id="pv-compare"></div>
+    </div>
+  </article>
+  <article class="tour-row flip" id="list">
+    <div class="tour-text">
+      <p class="eyebrow">Shopping list</p>
+      <h3>Track what you buy</h3>
+      <p>Add products from any store. Your list drives the dashboard, budget, Local Dollar and profile.</p>
+      <ul><li>Totals for spend, emissions and score</li><li>Remove items or load a sample list</li><li>Saved in your browser between visits</li></ul>
+      <a class="button" href="list.html">Open your list</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">list.html</span>
+      <div class="preview-body" id="pv-list"></div>
+    </div>
+  </article>
+  <article class="tour-row" id="budget">
+    <div class="tour-text">
+      <p class="eyebrow">Budget Planner</p>
+      <h3>Make $100 last the week</h3>
+      <p>Enter a weekly budget and get a basket that covers every food group and gets the most from each dollar.</p>
+      <ul><li>Plan for Balanced, Healthiest, Most local or Lowest cost</li><li>See which store makes the same basket cheapest</li><li>Money-saving tips and swaps from your list</li></ul>
+      <a class="button" href="budget.html">Plan your week</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">budget.html</span>
+      <div class="preview-body" id="pv-budget"></div>
+    </div>
+  </article>
+  <article class="tour-row flip" id="local">
+    <div class="tour-text">
+      <p class="eyebrow">Local Dollar</p>
+      <h3>See what stays in your community</h3>
+      <p>Based on local-multiplier research: about 48¢ of each dollar spent at local businesses stays local, versus 14¢ at chains.</p>
+      <ul><li>How much of your list or any amount stays local</li><li>Local, national and international breakdown</li><li>Emissions by food group and the neighbor effect</li></ul>
+      <a class="button" href="local.html">See your local dollar</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">local.html</span>
+      <div class="preview-body" id="pv-local"></div>
+    </div>
+  </article>
+  <article class="tour-row" id="profile">
+    <div class="tour-text">
+      <p class="eyebrow">Profile &amp; leaderboard</p>
+      <h3>Earn points for better choices</h3>
+      <p>Every item on your list earns points based on its score. Climb the leaderboard by choosing better.</p>
+      <ul><li>Your Ecosystems Score, points and health score</li><li>Leaderboard rank and points to pass the next person</li><li>Your top items and recent buys</li></ul>
+      <a class="button" href="profile.html">See your profile</a>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">profile.html</span>
+      <div class="preview-body" id="pv-profile"></div>
+    </div>
+  </article>
+  <article class="tour-row flip" id="scan">
+    <div class="tour-text">
+      <p class="eyebrow">Scan</p>
+      <h3>Scan products in the store</h3>
+      <p>In the mobile app, scan a barcode to see a product’s impact on the spot. On the web, use search instead.</p>
+      <ul><li>Barcode lookup for real product data</li><li>Instant HE Score while you shop</li></ul>
+      <span class="status">Coming in the mobile app</span>
+    </div>
+    <div class="tour-preview" aria-hidden="true">
+      <span class="preview-label">scan.html</span>
+      <div class="preview-body" id="pv-scan"></div>
+    </div>
+  </article>
+</section>
+
+<section class="feature-group" id="score">
+  <h2 class="section-title">How the HE Score works</h2>
+  <p class="lead">Every product gets a Healthy Ecosystems (HE) Score from 0 to 100 that balances three things.</p>
+  <div class="pillars">
+    <div class="pillar environment">
+      <img src="assets/icon-environment.svg" alt="">
+      <strong>45%</strong>
+      <h3>Environment</h3>
+      <p>Greenhouse-gas emissions per kilo of food. Buying from a farmers market lowers transport emissions.</p>
+    </div>
+    <div class="pillar health">
+      <img src="assets/icon-health-heart.svg" alt="">
+      <strong>35%</strong>
+      <h3>Health</h3>
+      <p>The product's Nutri-Score nutrition grade, from A (best) to E.</p>
+    </div>
+    <div class="pillar economy">
+      <img src="assets/icon-economy.svg" alt="">
+      <strong>20%</strong>
+      <h3>Local economy</h3>
+      <p>How much of what you pay stays with local businesses and growers.</p>
+    </div>
+  </div>
+  <div class="ratings">
+    <span class="tag good">75–100 great</span>
+    <span class="tag okay">50–74 medium</span>
+    <span class="tag bad">0–49 low</span>
+    <p>This is version 1 and uses sample data. The weights will be shaped with the community.</p>
+  </div>
+</section>
+
+<section class="cta about-cta">
+  <img src="assets/sprout-icon.svg" alt="">
+  <h2>Every Choice Makes a Difference</h2>
+  <p>Explore the connections behind your everyday choices and discover your impact on a healthier, more sustainable future.</p>
+  <a class="button dark-text" href="demo.html">Explore Demo</a>
+</section>
+
+<footer class="site-footer"></footer>
+</div>
+<script src="data.js?v=17"></script>
+<script src="app.js?v=17"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo | Healthy Ecosystems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Mulish:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=17">
+</head>
+
+<body data-page="demo">
+<div class="page">
+
+<header class="site-header bordered">
+  <a class="logo" href="index.html">
+    <img src="assets/logo.svg" alt="">
+    <span>Healthy<br>Ecosystems</span>
+  </a>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="demo.html" class="active">Demo</a>
+    <a href="features.html">Features</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="profile.html">Sign In</a>
+    <a class="pill-button" href="demo.html">Get Started</a>
+  </div>
+</header>
+
+<div class="app">
+  <aside class="sidebar">
+    <h2>Healthy Ecosystems</h2>
+    <nav class="side-nav">
+      <a href="demo.html" class="active"><img src="assets/nav-home.svg" alt="">Home</a>
+      <a href="search.html"><img src="assets/nav-search.svg" alt="">Search</a>
+      <a href="scan.html"><img src="assets/nav-scan.svg" alt="">Scan</a>
+      <a href="list.html"><img src="assets/nav-list.svg" alt="">List</a>
+      <a href="profile.html"><img src="assets/nav-profile.svg" alt="">Profile</a>
+    </nav>
+  </aside>
+
+  <main class="app-main">
+    <h1 class="hello">Hello!</h1>
+    <form class="search-field" role="search">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l5.5 5.5"/></svg>
+      <input id="search" type="search" placeholder="Search" aria-label="Search products" autocomplete="off">
+      <svg width="17" height="22" viewBox="0 0 17 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="1" width="7" height="12" rx="3.5"/><path d="M2 10a6.5 6.5 0 0 0 13 0M8.5 16.5V21"/></svg>
+    </form>
+    <div class="chips">
+      <button type="button">Milk</button>
+      <button type="button">Bread</button>
+      <button type="button">Eggs</button>
+      <button type="button">Apples</button>
+      <button type="button">Spinach</button>
+      <button type="button">Doritos</button>
+    </div>
+
+    <section class="score-card">
+      <h2>Ecosystems Score</h2>
+      <p class="big" id="eco-big"></p>
+      <div class="slide-bar"><div id="eco-bar"></div></div>
+      <div class="plant"><img src="assets/leaf-plant.svg" alt=""></div>
+      <p class="score-caption">Average score of everything on <a href="list.html">your list</a></p>
+    </section>
+
+    <section class="metrics">
+      <div class="metric">
+        <img class="icon" src="assets/icon-emissions.svg" alt="">
+        <h3>Emissions</h3>
+        <p class="value" id="d-emissions"></p>
+        <p class="note" id="d-emissions-note"><img src="assets/arrow-up-red.svg" alt=""><span></span></p>
+        <img class="chart" src="assets/icon-bar-chart.svg" alt="">
+      </div>
+      <div class="metric">
+        <img class="icon" src="assets/icon-local.svg" alt="">
+        <h3>Local Dollar Amount</h3>
+        <p class="value" id="d-local"></p>
+        <p class="note" id="d-local-note"><img src="assets/arrow-up-green.svg" alt=""><span></span></p>
+        <a class="card-cta" href="local.html">See where it goes →</a>
+      </div>
+      <div class="metric">
+        <img class="icon" src="assets/icon-health.svg" alt="">
+        <h3>Health Score</h3>
+        <div class="metric-gauge">
+          <div class="gauge" id="d-health"></div>
+          <span class="level" id="d-health-level"></span>
+        </div>
+        <img class="chart" src="assets/icon-bar-chart.svg" alt="">
+      </div>
+      <div class="metric">
+        <img class="icon" src="assets/icon-budget.svg" alt="">
+        <h3>Weekly Budget</h3>
+        <p class="value" id="d-budget"></p>
+        <p class="note" id="d-budget-note"></p>
+        <div class="budget-bar"><div id="d-budget-bar"></div></div>
+        <a class="card-cta" href="budget.html">Plan my week →</a>
+      </div>
+    </section>
+
+    <section class="lists">
+      <div class="item-list">
+        <h3>Top Items</h3>
+        <ul id="top-items"></ul>
+      </div>
+      <div class="item-list">
+        <h3>Recent Purchases</h3>
+        <ul id="recent-items"></ul>
+      </div>
+    </section>
+
+    <section class="tradeoffs">
+      <h2>Explore the Trade-offs</h2>
+      <p>Compare products to see how different choices affect the environment, local economy, and health.</p>
+      <a class="button-green" href="compare.html">Compare Products</a>
+      <img src="assets/leaves.svg" alt="">
+    </section>
+    <p class="sample-note">Scores use sample data for this demo.</p>
+  </main>
+</div>
+
+<p class="copyright">© 2026 Healthy Ecosystems</p>
+</div>
+<script src="data.js?v=17"></script>
+<script src="app.js?v=17"></script>
+</body>
+</html>
